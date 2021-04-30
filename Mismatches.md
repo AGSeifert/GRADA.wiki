@@ -12,3 +12,4 @@ There is a small problem for this example:
 - It will return 1 count in grada_analyze() (because lines are counted!)
 - without mismatches grada_analyze_positions() will find positions: 5, 8, 11 (no base will be counted doubled, and it will start with the first occourance)
 - with 1 mismatch allowed it will find positions: 4, 7, 10 (first possible, not best match!)
+
