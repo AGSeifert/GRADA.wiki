@@ -17,4 +17,6 @@ There is a small problem for this example:
 
 ### This will always lead to a shift of found positions!
 
+Like in this case. there are 1 count for 1, 2 mismatches right next to each other. This is just because with 2 mismatches an insertion is allowed.
+
 ![mismatch_problem](https://user-images.githubusercontent.com/73955527/118510870-a84f9380-b731-11eb-9efc-2710b1face24.png)
