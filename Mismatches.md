@@ -6,10 +6,12 @@ There are INDELS and SNPs implemented:
   - awk: a /(.{0,1}|X.)/ expression (one mismatches per line/read)
   - R: R-internal aregexec() command.  (multiple mismatches per line/read)
 
-## poly-X problem:
+## poly-X / Position shift problem:
 There is a small problem for this example:
 
 > Search "NNN" in "AAAANNNNNNNNN"
+
+**THIS IS ONLY APPLYING FOR grada_analyze_positions(method="awk")**
 
 - It will return 1 count in grada_analyze() (because lines are counted!)
 - without mismatches grada_analyze_positions() will find positions: 5, 8, 11 (no base will be counted doubled, and it will start with the first occourance)
