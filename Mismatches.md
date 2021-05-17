@@ -17,5 +17,4 @@ There is a small problem for this example:
 
 ### This will always lead to a shift of found positions!
 
-file:///home/voges/Bilder/mismatch_problem.png
 
