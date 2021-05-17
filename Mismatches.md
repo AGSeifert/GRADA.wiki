@@ -23,3 +23,11 @@ There is a small problem for this example:
 Like in this case. there are 1 count for 1, 2 mismatches right next to each other. This is just because with 2 mismatches an insertion is allowed.
 
 ![mismatch_problem](https://user-images.githubusercontent.com/73955527/118510870-a84f9380-b731-11eb-9efc-2710b1face24.png)
+
+## Mismatch  distribution
+
+Sometimes it seems there is a specific distribution in the found seqeuences over the positions of the read. But bear in mind, that if methdod="R" only the first found position will be registered and therefore the following is quite typical:
+
+![mismatch](https://user-images.githubusercontent.com/73955527/118517932-f36ca500-b737-11eb-8f8c-bc233286a457.png)
+
+with the method="awk" this distribution is not there anymore:
