@@ -7,11 +7,12 @@ There are INDELS and SNPs implemented:
   - R: R-internal aregexec() command.  (multiple mismatches per line/read)
 
 ## poly-X / Position shift problem:
+**THIS IS ONLY APPLYING FOR grada_analyze_positions(method="awk")**
+
 There is a small problem for this example:
 
 > Search "NNN" in "AAAANNNNNNNNN"
 
-**THIS IS ONLY APPLYING FOR grada_analyze_positions(method="awk")**
 
 - It will return 1 count in grada_analyze() (because lines are counted!)
 - without mismatches grada_analyze_positions() will find positions: 5, 8, 11 (no base will be counted doubled, and it will start with the first occourance)
