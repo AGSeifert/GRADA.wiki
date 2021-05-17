@@ -2,7 +2,9 @@
 There are INDELS and SNPs implemented:
 
 - In grada_analyze() its the 'agrep -#' option, which can be 1-8 and are a mismatch, a deletion or insertion.
-- In grada_analyze_positions its done via a /(.{0,1}|X.)/ expression. This should allow the same as in agrep. 
+- In grada_analyze_positions its done via 
+  - awk: a /(.{0,1}|X.)/ expression (one mismatches per line/read)
+  - R: R-internal aregexec() command.  (multiple mismatches per line/read)
 
 ## poly-X problem:
 There is a small problem for this example:
@@ -13,3 +15,4 @@ There is a small problem for this example:
 - without mismatches grada_analyze_positions() will find positions: 5, 8, 11 (no base will be counted doubled, and it will start with the first occourance)
 - with 1 mismatch allowed it will find positions: 4, 7, 10 (first possible, not best match!)
 
+### This will always lead to a shift of found positions!
