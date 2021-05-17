@@ -16,3 +16,6 @@ There is a small problem for this example:
 - with 1 mismatch allowed it will find positions: 4, 7, 10 (first possible, not best match!)
 
 ### This will always lead to a shift of found positions!
+
+file:///home/voges/Bilder/mismatch_problem.png
+
