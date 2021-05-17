@@ -31,3 +31,5 @@ Sometimes it seems there is a specific distribution in the found seqeuences over
 ![mismatch](https://user-images.githubusercontent.com/73955527/118517932-f36ca500-b737-11eb-8f8c-bc233286a457.png)
 
 with the method="awk" this distribution is not there anymore:
+
+![mismatch2](https://user-images.githubusercontent.com/73955527/118519926-dafd8a00-b739-11eb-8fd0-72d25e1d4994.png)
